@@ -104,7 +104,14 @@ else:
                 0 :"Gun"
             }
 
+            st.write("-------------------------------------")
             # st.write(f"you choose {reverse_Dict[your_choice]} and Computer cohoose {reverse_Dict[Computer_choice]}")
+            if your_choice is not None:
+
+                st.write(f"**You chose:** {reverse_Dict[your_choice]}")
+                st.write(f"**Computer chose:** {reverse_Dict[Computer_choice]}")
+                st.write("---")
+
 
             if Computer_choice == your_choice:
                 msg = st.empty()
