@@ -41,7 +41,6 @@ else:
     def game():
         st.sidebar.title(f'Hello **{st.session_state.username}** !......')
         st.sidebar.markdown("--------------------------------")
-        st.set_page_config(initial_sidebar_state="collapsed")
 
         page = st.sidebar.radio("Go to page",["Home","Snake water Gun Game","log out"])
 
@@ -109,7 +108,7 @@ else:
 
             if Computer_choice == your_choice:
                 msg = st.empty()
-                msg.sucess("its a draw")
+                msg.success("its a draw!")
                 time.sleep(2)
                 msg.empty()
 
