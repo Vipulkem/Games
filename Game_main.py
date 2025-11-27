@@ -109,7 +109,7 @@ else:
             if your_choice is not None:
 
                 st.write(f"**You chose:** {reverse_Dict[your_choice]}")
-                st.write(f"**Computer chose:** {reverse_Dict[Computer_choice]}")
+                st.write(f"**Opponent chose:** {reverse_Dict[Computer_choice]}")
                 st.write("---")
 
 
